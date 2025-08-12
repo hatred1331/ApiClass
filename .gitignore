@@ -11,6 +11,7 @@ target/
 *.iws
 *.iml
 *.ipr
+D:\projects\TestTask\src\test\java\org\example\CrptApiRequsetTest.java
 
 ### Eclipse ###
 .apt_generated
